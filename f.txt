@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-enhance database
-=======
-add caching layers
->>>>>>> feature46
+mprove load 
